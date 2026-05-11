@@ -76,8 +76,8 @@ Met één bestand (`docker-compose.yml`) beschrijf je:
 ## 📸 Installatie Screenshots
 
 <div style="display: flex; flex-wrap: wrap; gap: 10px;">
-  <img src="https://github.com/rawend-06/IT-Landscape/blob/main/Docker/Imagen_docker/installeren1.png" width="400">
-  <img src="https://github.com/rawend-06/IT-Landscape/blob/main/Docker/Imagen_docker/installeren2.png" width="400">
+  <img src="https://github.com/rawend-06/IT-Landscape/blob/main/Docker/Imagen_docker/installeren1.png" width="440">
+  <img src="https://github.com/rawend-06/IT-Landscape/blob/main/Docker/Imagen_docker/installeren2.png" width="440">
   <img src="https://github.com/rawend-06/IT-Landscape/blob/main/Docker/Imagen_docker/installeren3.png" width="448">
   <img src="https://github.com/rawend-06/IT-Landscape/blob/main/Docker/Imagen_docker/installeren4.png" width="448">
   <img src="https://github.com/rawend-06/IT-Landscape/blob/main/Docker/Imagen_docker/installeren5.png" width="448">
