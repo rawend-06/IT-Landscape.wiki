@@ -76,16 +76,16 @@ Met één bestand (`docker-compose.yml`) beschrijf je:
 ## 📸 Installatie Screenshots
 
 <div style="display: flex; flex-wrap: wrap; gap: 10px;">
-  <img src="https://github.com/rawend-06/IT-Landscape/blob/main/Docker/Imagen_docker/installeren1.png" width="500">
-  <img src="https://github.com/rawend-06/IT-Landscape/blob/main/Docker/Imagen_docker/installeren2.png" width="500">
-  <img src="https://github.com/rawend-06/IT-Landscape/blob/main/Docker/Imagen_docker/installeren3.png" width="500">
-  <img src="https://github.com/rawend-06/IT-Landscape/blob/main/Docker/Imagen_docker/installeren4.png" width="500">
-  <img src="https://github.com/rawend-06/IT-Landscape/blob/main/Docker/Imagen_docker/installeren5.png" width="500">
-  <img src="https://github.com/rawend-06/IT-Landscape/blob/main/Docker/Imagen_docker/installeren6.png" width="500">
-  <img src="https://github.com/rawend-06/IT-Landscape/blob/main/Docker/Imagen_docker/installeren7.png" width="500">
-  <img src="https://github.com/rawend-06/IT-Landscape/blob/main/Docker/Imagen_docker/installeren8.png" width="500">
-  <img src="https://github.com/rawend-06/IT-Landscape/blob/main/Docker/Imagen_docker/installeren9.png" width="500">
-  <img src="https://github.com/rawend-06/IT-Landscape/blob/main/Docker/Imagen_docker/installeren10.png" width="500">
+  <img src="https://github.com/rawend-06/IT-Landscape/blob/main/Docker/Imagen_docker/installeren1.png" width="448">
+  <img src="https://github.com/rawend-06/IT-Landscape/blob/main/Docker/Imagen_docker/installeren2.png" width="448">
+  <img src="https://github.com/rawend-06/IT-Landscape/blob/main/Docker/Imagen_docker/installeren3.png" width="448">
+  <img src="https://github.com/rawend-06/IT-Landscape/blob/main/Docker/Imagen_docker/installeren4.png" width="448">
+  <img src="https://github.com/rawend-06/IT-Landscape/blob/main/Docker/Imagen_docker/installeren5.png" width="448">
+  <img src="https://github.com/rawend-06/IT-Landscape/blob/main/Docker/Imagen_docker/installeren6.png" width="448">
+  <img src="https://github.com/rawend-06/IT-Landscape/blob/main/Docker/Imagen_docker/installeren7.png" width="448">
+  <img src="https://github.com/rawend-06/IT-Landscape/blob/main/Docker/Imagen_docker/installeren8.png" width="448">
+  <img src="https://github.com/rawend-06/IT-Landscape/blob/main/Docker/Imagen_docker/installeren9.png" width="448">
+  <img src="https://github.com/rawend-06/IT-Landscape/blob/main/Docker/Imagen_docker/installeren10.png" width="448">
 </div>
 
 ---
@@ -94,14 +94,14 @@ Met één bestand (`docker-compose.yml`) beschrijf je:
 ## 📸 Commando Screenshots
 
 <div style="display: flex; flex-wrap: wrap; gap: 10px;">
-  <img src="https://github.com/rawend-06/IT-Landscape/blob/main/Docker/Imagen_docker/comandos1.png" width="600">
-  <img src="https://github.com/rawend-06/IT-Landscape/blob/main/Docker/Imagen_docker/comandos2.png" width="600">
-  <img src="https://github.com/rawend-06/IT-Landscape/blob/main/Docker/Imagen_docker/comandos3.png" width="600">
-  <img src="https://github.com/rawend-06/IT-Landscape/blob/main/Docker/Imagen_docker/comandos4.png" width="600">
-  <img src="https://github.com/rawend-06/IT-Landscape/blob/main/Docker/Imagen_docker/comandos5.png" width="600">
-  <img src="https://github.com/rawend-06/IT-Landscape/blob/main/Docker/Imagen_docker/comandos7.png" width="600">
-  <img src="https://github.com/rawend-06/IT-Landscape/blob/main/Docker/Imagen_docker/comandos8.png" width="600">
-  <img src="https://github.com/rawend-06/IT-Landscape/blob/main/Docker/Imagen_docker/comandos9.png" width="600">
+  <img src="https://github.com/rawend-06/IT-Landscape/blob/main/Docker/Imagen_docker/comandos1.png" width="448">
+  <img src="https://github.com/rawend-06/IT-Landscape/blob/main/Docker/Imagen_docker/comandos2.png" width="448">
+  <img src="https://github.com/rawend-06/IT-Landscape/blob/main/Docker/Imagen_docker/comandos3.png" width="448">
+  <img src="https://github.com/rawend-06/IT-Landscape/blob/main/Docker/Imagen_docker/comandos4.png" width="448">
+  <img src="https://github.com/rawend-06/IT-Landscape/blob/main/Docker/Imagen_docker/comandos5.png" width="448">
+  <img src="https://github.com/rawend-06/IT-Landscape/blob/main/Docker/Imagen_docker/comandos7.png" width="448">
+  <img src="https://github.com/rawend-06/IT-Landscape/blob/main/Docker/Imagen_docker/comandos8.png" width="448">
+  <img src="https://github.com/rawend-06/IT-Landscape/blob/main/Docker/Imagen_docker/comandos9.png" width="448">
 </div>
 
 ---
@@ -109,6 +109,6 @@ Met één bestand (`docker-compose.yml`) beschrijf je:
 ## 📸 Dockerfile & Compose
 
 <div style="display: flex; gap: 20px;">
-  <img src="https://github.com/rawend-06/IT-Landscape/blob/main/Docker/Imagen_docker/dockerfile.png" width="600">
-  <img src="https://github.com/rawend-06/IT-Landscape/blob/main/Docker/Imagen_docker/dockerCompose.png" width="600">
+  <img src="https://github.com/rawend-06/IT-Landscape/blob/main/Docker/Imagen_docker/dockerfile.png" width="448">
+  <img src="https://github.com/rawend-06/IT-Landscape/blob/main/Docker/Imagen_docker/dockerCompose.png" width="448">
 </div>
