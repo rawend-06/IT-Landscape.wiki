@@ -1,8 +1,8 @@
+# Docker
 
-<div>
-  <h1>Docker</h1>
-  <img src="https://github.com/rawend-06/IT-Landscape/blob/main/Docker/Imagen_docker/docker_120x120.png" width="120"  >
-</div>
+|  |  |
+|---|---|
+| <img src="https://github.com/rawend-06/IT-Landscape/blob/main/Docker/Imagen_docker/docker_120x120.png?raw=1" width="120" /> | > **📌 Navigatie**  <br> • [Wat is Docker?](#wat-is-docker-en-waarvoor-wordt-het-gebruikt) <br> • [Installatie Docker](#installatie-docker) <br> • [Basis commando’s](#basis-commandos) <br> • [Dockerfile](#dockerfile) <br> • [Docker Compose](#docker-compose) <br> • [📸 Dockerfile & Compose](#dockerfile--compose) |
 
 ---
 
@@ -11,6 +11,9 @@
 Docker is een platform dat IT’ers vaak gebruiken om software die ze hebben ontwikkeld in containers te plaatsen.  
 Doordat de software in een container zit, kun je deze overal uitvoeren en blijft het altijd hetzelfde, ongeacht het systeem of de omgeving.  
 Het is snel, eenvoudig en zorgt ervoor dat applicaties consistent draaien op elke machine.
+
+> [!TIP]
+> Docker zorgt ervoor dat je applicatie **overal hetzelfde werkt**, ongeacht het systeem.
 
 ---
 
@@ -31,8 +34,40 @@ Het is snel, eenvoudig en zorgt ervoor dat applicaties consistent draaien op elk
 10. Start Docker en log in  
 11. Klaar ✅  
 
-onderaande pagina kunt u de installatie Screenshots vinden
- 
+> [!IMPORTANT]
+> Hieronder kan je de installatie screenshots openen.
+
+### 📸 Installatie Screenshots
+
+<details>
+<summary><b>Klik om screenshots te tonen</b></summary>
+<br>
+
+<table>
+<tr>
+<td><img src="https://github.com/rawend-06/IT-Landscape/blob/main/Docker/Imagen_docker/installeren1.png?raw=1" width="443" /></td>
+<td><img src="https://github.com/rawend-06/IT-Landscape/blob/main/Docker/Imagen_docker/installeren2.png?raw=1" width="443" /></td>
+</tr>
+<tr>
+<td><img src="https://github.com/rawend-06/IT-Landscape/blob/main/Docker/Imagen_docker/installeren3.png?raw=1" width="443" /></td>
+<td><img src="https://github.com/rawend-06/IT-Landscape/blob/main/Docker/Imagen_docker/installeren4.png?raw=1" width="443" /></td>
+</tr>
+<tr>
+<td><img src="https://github.com/rawend-06/IT-Landscape/blob/main/Docker/Imagen_docker/installeren5.png?raw=1" width="443" /></td>
+<td><img src="https://github.com/rawend-06/IT-Landscape/blob/main/Docker/Imagen_docker/installeren6.png?raw=1" width="443" /></td>
+</tr>
+<tr>
+<td><img src="https://github.com/rawend-06/IT-Landscape/blob/main/Docker/Imagen_docker/installeren7.png?raw=1" width="443" /></td>
+<td><img src="https://github.com/rawend-06/IT-Landscape/blob/main/Docker/Imagen_docker/installeren8.png?raw=1" width="443" /></td>
+</tr>
+<tr>
+<td><img src="https://github.com/rawend-06/IT-Landscape/blob/main/Docker/Imagen_docker/installeren9.png?raw=1" width="443" /></td>
+<td><img src="https://github.com/rawend-06/IT-Landscape/blob/main/Docker/Imagen_docker/installeren10.png?raw=1" width="443" /></td>
+</tr>
+</table>
+
+</details>
+
 ---
 
 ## Basis commando's
@@ -48,8 +83,52 @@ onderaande pagina kunt u de installatie Screenshots vinden
 - **docker --version** → Toon versie  
 - **docker compose down -v** → Stop containers  
 
----
+> [!NOTE]
+> Hieronder staan screenshots van de werking van de commando’s.
 
+### 📸 Commando Screenshots
+
+
+<details>
+<summary><b>Klik om screenshots te tonen</b></summary>
+<br>
+
+<table>
+<tr>
+<td><img src="https://github.com/rawend-06/IT-Landscape/blob/main/Docker/Imagen_docker/comandos1.png?raw=1" width="443"></td>
+<td><img src="https://github.com/rawend-06/IT-Landscape/blob/main/Docker/Imagen_docker/comandos2.png?raw=1" width="443"></td>
+</tr>
+
+<tr>
+<td><img src="https://github.com/rawend-06/IT-Landscape/blob/main/Docker/Imagen_docker/comandos3.png?raw=1" width="443"></td>
+<td><img src="https://github.com/rawend-06/IT-Landscape/blob/main/Docker/Imagen_docker/comandos4.png?raw=1" width="443"></td>
+</tr>
+
+<tr>
+<td><img src="https://github.com/rawend-06/IT-Landscape/blob/main/Docker/Imagen_docker/comandos5.png?raw=1" width="443"></td>
+<td><img src="https://github.com/rawend-06/IT-Landscape/blob/main/Docker/Imagen_docker/comandos6.png?raw=1" width="443"></td>
+</tr>
+
+<tr>
+<td><img src="https://github.com/rawend-06/IT-Landscape/blob/main/Docker/Imagen_docker/comandos7.png?raw=1" width="443"></td>
+<td><img src="https://github.com/rawend-06/IT-Landscape/blob/main/Docker/Imagen_docker/comandos8.png?raw=1" width="443"></td>
+</tr>
+
+<tr>
+<td><img src="https://github.com/rawend-06/IT-Landscape/blob/main/Docker/Imagen_docker/comandos9.png?raw=1" width="443"></td>
+<td><img src="https://github.com/rawend-06/IT-Landscape/blob/main/Docker/Imagen_docker/comandos10.png?raw=1" width="443"></td>
+</tr>
+
+<tr>
+<td><img src="https://github.com/rawend-06/IT-Landscape/blob/main/Docker/Imagen_docker/comandos11.png?raw=1" width="443"></td>
+
+</tr>
+</table>
+
+</details>
+
+
+---
 
 ## Dockerfile
 
@@ -73,42 +152,11 @@ Met één bestand (`docker-compose.yml`) beschrijf je:
 
 ---
 
-## 📸 Installatie Screenshots
+## 📸 Dockerfile & Compose {#dockerfile--compose}
 
-<div style="display: flex; flex-wrap: wrap; gap: 10px;">
-  <img src="https://github.com/rawend-06/IT-Landscape/blob/main/Docker/Imagen_docker/installeren1.png" width="443">
-  <img src="https://github.com/rawend-06/IT-Landscape/blob/main/Docker/Imagen_docker/installeren2.png" width="443">
-  <img src="https://github.com/rawend-06/IT-Landscape/blob/main/Docker/Imagen_docker/installeren3.png" width="443">
-  <img src="https://github.com/rawend-06/IT-Landscape/blob/main/Docker/Imagen_docker/installeren4.png" width="443">
-  <img src="https://github.com/rawend-06/IT-Landscape/blob/main/Docker/Imagen_docker/installeren5.png" width="443">
-  <img src="https://github.com/rawend-06/IT-Landscape/blob/main/Docker/Imagen_docker/installeren6.png" width="443">
-  <img src="https://github.com/rawend-06/IT-Landscape/blob/main/Docker/Imagen_docker/installeren7.png" width="443">
-  <img src="https://github.com/rawend-06/IT-Landscape/blob/main/Docker/Imagen_docker/installeren8.png" width="443">
-  <img src="https://github.com/rawend-06/IT-Landscape/blob/main/Docker/Imagen_docker/installeren9.png" width="443">
-  <img src="https://github.com/rawend-06/IT-Landscape/blob/main/Docker/Imagen_docker/installeren10.png" width="443">
-</div>
-
----
-
-
-## 📸 Commando Screenshots
-
-<div style="display: flex; flex-wrap: wrap; gap: 10px;">
-  <img src="https://github.com/rawend-06/IT-Landscape/blob/main/Docker/Imagen_docker/comandos1.png" width="443">
-  <img src="https://github.com/rawend-06/IT-Landscape/blob/main/Docker/Imagen_docker/comandos2.png" width="443">
-  <img src="https://github.com/rawend-06/IT-Landscape/blob/main/Docker/Imagen_docker/comandos3.png" width="443">
-  <img src="https://github.com/rawend-06/IT-Landscape/blob/main/Docker/Imagen_docker/comandos4.png" width="443">
-  <img src="https://github.com/rawend-06/IT-Landscape/blob/main/Docker/Imagen_docker/comandos5.png" width="443">
-  <img src="https://github.com/rawend-06/IT-Landscape/blob/main/Docker/Imagen_docker/comandos7.png" width="443">
-  <img src="https://github.com/rawend-06/IT-Landscape/blob/main/Docker/Imagen_docker/comandos8.png" width="443">
-  <img src="https://github.com/rawend-06/IT-Landscape/blob/main/Docker/Imagen_docker/comandos9.png" width="443">
-</div
-
----
-
-## 📸 Dockerfile & Compose
-
-<div style="display: flex; gap: 20px;">
-  <img src="https://github.com/rawend-06/IT-Landscape/blob/main/Docker/Imagen_docker/dockerfile.png" width="443">
-  <img src="https://github.com/rawend-06/IT-Landscape/blob/main/Docker/Imagen_docker/dockerCompose.png" width="443">
-</div>
+<table>
+<tr>
+<td><img src="https://github.com/rawend-06/IT-Landscape/blob/main/Docker/Imagen_docker/dockerfile.png?raw=1" width="443" /></td>
+<td><img src="https://github.com/rawend-06/IT-Landscape/blob/main/Docker/Imagen_docker/dockerCompose.png?raw=1" width="443" /></td>
+</tr>
+</table>
