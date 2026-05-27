@@ -2,7 +2,7 @@
 
 |  |  |
 |---|---|
-| <img src="https://github.com/rawend-06/IT-Landscape/blob/main/CMS/Images/logo_cms.png?raw=1" width="120" /> | > **📌 Navigatie**  <br> • [Wat is een CMS?](#wat-is-een-cms) <br> • [WordPress en waarom?](#wordpress-en-waarom) <br> • [Opstart-instructies](#opstart-instructies) <br> • [Hulpbronnen](#hulpbronnen) <br> • [📸 Setup Screenshots](#setup-screenshots) <br> • [CV pagina bouwen](#cv-pagina-bouwen) <br> • [📸 Screenshots CV pagina bouwen](#screenshots-cv-pagina-bouwen) |
+| <img src="https://github.com/rawend-06/IT-Landscape/blob/main/CMS/Images/logo_cms.png?raw=1" width="120" /> | Navigatie  <br> • [Wat is een CMS?](#wat-is-een-cms) <br> • [WordPress en waarom?](#wordpress-en-waarom) <br> • [Opstart-instructies](#opstart-instructies) <br> • [Hulpbronnen](#hulpbronnen) <br> • [ Setup Screenshots](#setup-screenshots) <br> • [CV pagina bouwen](#cv-pagina-bouwen) <br> • [ Screenshots CV pagina bouwen](#screenshots-cv-pagina-bouwen) |
 
 ---
 
@@ -43,7 +43,7 @@ Ik heb bij mijn project zelf extra styling geschreven met CSS.
 3. Start de containers met: `docker compose up -d`
 4. Controleer containers: `docker ps`
 5. Open in je browser: `http://localhost:8080` en vul je gegevens in
-6. Log in ✅
+6. Log in 
 
 > [!IMPORTANT]
 > Als `8080` al gebruikt wordt, pas dit aan naar bv. `8081:80`.
@@ -56,9 +56,9 @@ Ik heb bij mijn project zelf extra styling geschreven met CSS.
 - [MySQL Docker Hub](https://hub.docker.com/_/mysql)
 - [Docker Compose Documentation](https://docs.docker.com/compose/)
 
----
 
-## 📸 Setup Screenshots
+
+###  Setup Screenshots
 
 <details>
 <summary><b>Klik om screenshots te tonen</b></summary>
@@ -100,9 +100,9 @@ Ik heb bij mijn project zelf extra styling geschreven met CSS.
 > [!TIP]
 > Zet in je CV zeker: **Over mij**, **Skills**, **Opleiding**, **Projecten**, **Contact**.
 
----
 
-## 📸 Screenshots CV pagina bouwen
+
+###  Screenshots CV pagina bouwen
 
 <details>
 <summary><b>Klik om screenshots te tonen</b></summary>
@@ -123,7 +123,7 @@ Ik heb bij mijn project zelf extra styling geschreven met CSS.
   </tr>
   <tr>
     <td><img src="https://github.com/rawend-06/IT-Landscape/blob/main/CMS/Images/CMSImagesstap15-eindresultaat.png.png?raw=1" width="443" /></td>
-    
+    <td><img src="https://github.com/rawend-06/IT-Landscape/blob/main/CMS/Images/CV.png?raw=1" width="443" /></td>
   </tr>
 </table>
 
