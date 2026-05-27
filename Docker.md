@@ -2,7 +2,7 @@
 
 |  |  |
 |---|---|
-| <img src="https://github.com/rawend-06/IT-Landscape/blob/main/Docker/Imagen_docker/docker_120x120.png?raw=1" width="120" /> | > **📌 Navigatie**  <br> • [Wat is Docker?](#wat-is-docker-en-waarvoor-wordt-het-gebruikt) <br> • [Installatie Docker](#installatie-docker) <br> • [Basis commando’s](#basis-commandos) <br> • [Dockerfile](#dockerfile) <br> • [Docker Compose](#docker-compose) <br> • [📸 Dockerfile & Compose](#dockerfile--compose) |
+| <img src="https://github.com/rawend-06/IT-Landscape/blob/main/Docker/Imagen_docker/docker_120x120.png?raw=1" width="120" /> |  Navigatie  <br> • [Wat is Docker?](#wat-is-docker-en-waarvoor-wordt-het-gebruikt) <br> • [Installatie Docker](#installatie-docker) <br> • [Basis commando’s](#basis-commandos) <br> • [Dockerfile](#dockerfile) <br> • [Docker Compose](#docker-compose) <br> • [ Dockerfile & Compose](#dockerfile--compose) |
 
 ---
 
@@ -22,7 +22,7 @@ Het is snel, eenvoudig en zorgt ervoor dat applicaties consistent draaien op elk
 ### Volg deze stappen:
 
 1. Ga naar de officiële Docker website  
-   👉 https://www.docker.com/products/docker-desktop  
+    https://www.docker.com/products/docker-desktop  
 2. Klik op **Download Docker Desktop**  
 3. Kies jouw besturingssysteem  
 4. Open het gedownloade bestand  
@@ -32,12 +32,12 @@ Het is snel, eenvoudig en zorgt ervoor dat applicaties consistent draaien op elk
 8. Wacht tot installatie klaar is  
 9. Klik op **Close**  
 10. Start Docker en log in  
-11. Klaar ✅  
+11. Klaar   
 
 > [!IMPORTANT]
 > Hieronder kan je de installatie screenshots openen.
 
-### 📸 Installatie Screenshots
+###  Installatie Screenshots
 
 <details>
 <summary><b>Klik om screenshots te tonen</b></summary>
@@ -86,7 +86,7 @@ Het is snel, eenvoudig en zorgt ervoor dat applicaties consistent draaien op elk
 > [!NOTE]
 > Hieronder staan screenshots van de werking van de commando’s.
 
-### 📸 Commando Screenshots
+###  Commando Screenshots
 
 
 <details>
@@ -135,7 +135,7 @@ Het is snel, eenvoudig en zorgt ervoor dat applicaties consistent draaien op elk
 Een Dockerfile is een tekstbestand waarin staat hoe jouw applicatie gebouwd moet worden.  
 Docker volgt deze stappen automatisch om telkens dezelfde image te maken.  
 
-👉 Hierdoor werkt je applicatie overal hetzelfde.
+ Hierdoor werkt je applicatie overal hetzelfde.
 
 ---
 
@@ -148,11 +148,11 @@ Met één bestand (`docker-compose.yml`) beschrijf je:
 - hoe ze samenwerken  
 - instellingen  
 
-👉 Daarna start je alles met één commando `docker compose up -d`.
+ Daarna start je alles met één commando `docker compose up -d`.
 
 ---
 
-## 📸 Dockerfile & Compose {#dockerfile--compose}
+##  Dockerfile & Compose {#dockerfile--compose}
 
 <table>
 <tr>
