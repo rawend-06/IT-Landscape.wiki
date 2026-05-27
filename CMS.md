@@ -97,8 +97,6 @@ Ik heb bij mijn project zelf extra styling geschreven met CSS.
 6. Thema aanpassen  
 7. Klaar: `http://localhost:8080`
 
-> [!TIP]
-> Zet in je CV zeker: **Over mij**, **Skills**, **Opleiding**, **Projecten**, **Contact**.
 
 
 
