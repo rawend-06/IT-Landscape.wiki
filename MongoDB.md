@@ -1,6 +1,6 @@
 |  |  |
 |---|---|
-| <img src="https://www.mongodb.com/assets/images/global/favicon.ico" width="60" /> | Navigatie <br> • [Wat is MongoDB?](#wat-is-mongodb) <br> • [Praktische toepassingen](#praktische-toepassingen-van-mongodb) <br> • [Installatie](#installatie) <br> • [Beheer commando's](#beheer-commandos) <br> • [Backup maken](#backup-maken) <br> • [Schaalbaarheid](#schaalbaarheid) <br> • [Hulpmiddelen](#hulpmiddelen) |
+| <img src="https://github.com/rawend-06/IT-Landscape/blob/main/Mongodb/images/logo.png" width="120" /> | Navigatie <br> • [Wat is MongoDB?](#wat-is-mongodb) <br> • [Praktische toepassingen](#praktische-toepassingen-van-mongodb) <br> • [Installatie](#installatie) <br> • [Beheer commando's](#beheer-commandos) <br> • [Backup maken](#backup-maken) <br> • [Schaalbaarheid](#schaalbaarheid) <br> • [Hulpmiddelen](#hulpmiddelen) |
 
 ---
 
