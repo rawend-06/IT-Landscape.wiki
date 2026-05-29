@@ -152,7 +152,7 @@ Met één bestand (`docker-compose.yml`) beschrijf je:
 
 ---
 
-##  Dockerfile & Compose {#dockerfile--compose}
+##  Dockerfile & Compose
 
 <table>
 <tr>
